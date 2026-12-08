@@ -564,16 +564,6 @@ table.data tbody tr:nth-child(even) td { background: #fcfdff; }
 .site-footer .small { font-size: .8rem; line-height: 1.65; color: #7c8b9a; }
 
 /* ───────── 문서 페이지 ───────── */
-.contact-placeholder {
-  padding: 12px 14px;
-  background: #fff8ed;
-  border: 1px dashed #e6b877;
-  border-radius: 10px;
-  font-size: .9rem;
-  color: #7a4b00;
-  margin: 10px 0 16px;
-}
-.contact-placeholder span { font-weight: 700; }
 
 .doc {
   background: var(--card);
