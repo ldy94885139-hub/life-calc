@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 사이트 주소가 정해지면 아래 Sitemap 줄의 주석을 풀고 주소를 바꿔 주세요.
+# Sitemap: https://아이디.github.io/저장소이름/sitemap.xml
